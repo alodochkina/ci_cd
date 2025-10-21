@@ -3,10 +3,10 @@
 A small CI/CD setup for the "Simple Bash Utils" project (implementations of cat and grep) using GitLab CI.
 
 Repository layout
-- cat/ — source, tests and Makefile for s21_cat
-- grep/ — source, tests and Makefile for s21_grep
-- build.sh, test.sh, style.sh, deploy.sh — helper scripts
-- .gitlab-ci.yml — CI pipeline definition
+- cat/ - source, tests and Makefile for s21_cat
+- grep/ - source, tests and Makefile for s21_grep
+- build.sh, test.sh, style.sh, deploy.sh - helper scripts
+- .gitlab-ci.yml - CI pipeline definition
 
 Quick start (local)
 1. Build
