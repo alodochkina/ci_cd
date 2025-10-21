@@ -45,10 +45,5 @@ CI pipeline
 - Defined in [.gitlab-ci.yml](.gitlab-ci.yml) with stages: build → style → test → deploy.
 - build-job produces artifacts: src/cat/s21_cat and src/grep/s21_grep.
 
-Contributing ideas
-- Add more unit/integration tests and edge-case coverage.
-- Add usage examples and expected outputs in README.
-- Integrate pre-commit hooks for automatic formatting.
-
 License
 - The project is distributed under GPLv3 (see [LICENSE](LICENSE)).
